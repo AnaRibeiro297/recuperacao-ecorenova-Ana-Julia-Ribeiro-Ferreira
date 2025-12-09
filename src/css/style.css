@@ -1,0 +1,60 @@
+*{
+    box-sizing:border-box;
+    padding: 0px;
+    width: 0px;
+}
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header{
+    background-color: darkgreen;    
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;  /*Para pode jogar o logo para a esquerda e o menu para a direita*/
+    align-items: center /*Para alinhar*/
+
+}
+
+ul{
+    display: flex;
+    gap: 20px
+    /*Para os itens ficar de lado a lado*/
+}
+
+#hero{
+    height: 300px;
+    background-color: chartreuse; /*Uma cor mais diferente do verde escuro*/
+    display: flex;
+    flex-direction: column; /*Mudança de direção*/
+    justify-content: center;
+    align-items: center
+}
+
+ h1{
+    font-size:larger;
+    margin: 20px;
+ }
+
+ .gri-container{
+    display: grid;   /*Definições das colunas */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+ }
+
+.card{
+    background-color: darkgrey; 
+    border: 1px solid; /*Fina*/
+    padding: 20px; /*Para não colocar a borda*/
+    border-radius:20px;
+
+}
+
+.a{
+    background-color:brown; /*Para aparecer o saiba mais */
+    padding: 10px;
+}
+
+
+
